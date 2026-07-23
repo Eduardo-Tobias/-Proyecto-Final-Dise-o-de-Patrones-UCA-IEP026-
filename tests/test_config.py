@@ -1,3 +1,15 @@
+"""
+Archivo    : test_config.py
+Descripción: Pruebas unitarias para el patrón Singleton (ConfiguracionApp).
+             Verifica unicidad de instancia, consistencia de valores
+             y comportamiento según variable de entorno.
+Patrón GoF : Singleton (Creacional)
+Curso      : Diseño de Patrones (UCA-IEP026)
+Autores    : Jose Eduardo Tobias Cedillo — 4016@ucarolina.edu.mx — 4016
+             Jose Eduardo Tobias Cedillo — 4016@ucarolina.edu.mx — 4016
+Fecha      : 22/07/2026
+"""
+
 from src.config.configuracion import ConfiguracionApp
 
 def test_singleton_retorna_misma_instancia():

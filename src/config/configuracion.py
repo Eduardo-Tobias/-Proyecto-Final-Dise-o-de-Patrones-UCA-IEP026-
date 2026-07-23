@@ -1,3 +1,15 @@
+"""
+Archivo    : configuracion.py
+Descripción: Configuración global de la aplicación usando el patrón Singleton.
+             Garantiza que solo exista una instancia de ConfiguracionApp
+             en todo el ciclo de vida del proceso.
+Patrón GoF : Singleton (Creacional)
+Curso      : Diseño de Patrones (UCA-IEP026)
+Autores    : Jose Eduardo Tobias Cedillo — 4016@ucarolina.edu.mx — 4016
+             Jose Eduardo Tobias Cedillo — 4016@ucarolina.edu.mx — 4016
+Fecha      : 22/07/2026
+"""
+
 import os
 
 class ConfiguracionApp:
